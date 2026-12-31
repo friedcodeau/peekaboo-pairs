@@ -1,0 +1,6 @@
+{
+  "name": "Peekaboo Pairs",
+  "description": "A colorful, kid-safe memory card matching adventure for ages 4 to 8 with four playful worlds, 10 growing levels, and cheerful sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
